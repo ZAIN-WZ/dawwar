@@ -25,9 +25,10 @@
 | **jsDelivr** (الأساسي) | [تحميل](https://cdn.jsdelivr.net/gh/ZAIN-WZ/dawwar@v1.0/docs/dawwar.apk) |
 | **jsDelivr — Fastly** | [تحميل](https://fastly.jsdelivr.net/gh/ZAIN-WZ/dawwar@v1.0/docs/dawwar.apk) |
 | **jsDelivr — Gcore** | [تحميل](https://gcore.jsdelivr.net/gh/ZAIN-WZ/dawwar@v1.0/docs/dawwar.apk) |
-| **raw.githack** | [تحميل](https://raw.githack.com/ZAIN-WZ/dawwar/v1.0/docs/dawwar.apk) |
-| **gh-proxy** | [تحميل](https://gh-proxy.com/https://raw.githubusercontent.com/ZAIN-WZ/dawwar/v1.0/docs/dawwar.apk) |
-| **GitHub Releases** | [تحميل](https://github.com/ZAIN-WZ/dawwar/releases/latest/download/dawwar.apk) |
+| **gh-proxy** | [تحميل](https://gh-proxy.com/https://github.com/ZAIN-WZ/dawwar/releases/download/v1.0/dawwar.apk) |
+| **ghproxy.net** | [تحميل](https://ghproxy.net/https://github.com/ZAIN-WZ/dawwar/releases/download/v1.0/dawwar.apk) |
+| **ghfast.top** | [تحميل](https://ghfast.top/https://github.com/ZAIN-WZ/dawwar/releases/download/v1.0/dawwar.apk) |
+| **GitHub Releases** (المصدر الرسمي) | [تحميل](https://github.com/ZAIN-WZ/dawwar/releases/latest/download/dawwar.apk) |
 
 **بصمة الملف (SHA-256):**
 
