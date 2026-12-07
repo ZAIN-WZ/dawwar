@@ -1,0 +1,28 @@
+# نواتج البناء
+build/
+gen/
+dist/
+*.apk
+!docs/dawwar.apk
+*.aab
+*.apks
+*.idsig
+
+# مفاتيح التوقيع — لا تُرفع أبداً
+.keystore/
+*.jks
+*.keystore
+keystore.properties
+keystore.env
+
+# إعدادات SDK المحلية
+local.properties
+
+# محرّرات ونظام
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+*.log
